@@ -1,22 +1,34 @@
-# Stack Problems
+# DSA in Python
 
-## Solved Problems
+A structured collection of Data Structures and Algorithms practice problems implemented in Python. This repository documents my problem-solving practice as I prepare for software engineering interviews.
 
-1. Valid Parentheses
-2. Min Stack
-3. Daily Temperatures
-4. Next Greater Element 1 and 2
-5. Simplify_path
-6.Remove k digits
-7.Evaluate RPN
+## Topics
 
-## Revision Status
+- Arrays and Strings
+- Binary Search
+- Hash Maps
+- Linked Lists
+- Stacks and Queues
+- Sliding Window
+- Prefix Sum
+- Graphs
 
-- Revised all Stack problems on June 19, 2026.
-- Practiced dry runs and complexity analysis.
+## How I Practise
 
-## Topics Covered
+For each problem, I focus on:
+1. Understanding the problem and constraints.
+2. Starting with a straightforward approach.
+3. Improving the solution where possible.
+4. Dry-running edge cases.
+5. Analysing time and space complexity.
 
-- Stack Basics
-- Monotonic Stack
-- Next Greater Element
+## Language
+
+- Python
+
+## Goal
+
+Build strong problem-solving fundamentals and write clear, efficient solutions for SDE interviews.
+
+---
+*This repository is actively updated as I learn and revise new topics.*
